@@ -159,7 +159,7 @@ const projects = [
   {
   title: "ERP with E-Commerce",
   images: groceryImages,
-  liveLink: "https://grocery-client-five.vercel.app",
+  liveLink: "https://ecommerce-website-jet-delta.vercel.app",
   techStack: [
     { name: "NestJS", icon: SiNestjs },
     { name: "PostgreSQL", icon: SiPostgresql },

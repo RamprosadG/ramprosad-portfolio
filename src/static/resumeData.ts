@@ -46,7 +46,7 @@ export const resumeData: ResumeData = {
   name: "RAMPROSAD GHARAMI",
 
   summary:
-    "Software Engineer with 2+ years of experience building ERP, e-commerce, and business applications using Node.js, TypeScript, React, Next.js, PostgreSQL, and MongoDB. Experienced in RESTful APIs, database optimization, JWT authentication, RBAC, real-time systems, and Docker deployment. Strong problem-solving background with 3000+ competitive programming problems solved.",
+    "Software Engineer with 3+ years of experience building ERP, e-commerce, and business applications using Node.js, TypeScript, React, Next.js, PostgreSQL, and MongoDB. Experienced in RESTful APIs, database optimization, JWT authentication, RBAC, real-time systems, and Docker deployment. Strong problem-solving background with 3000+ competitive programming problems solved.",
 
   contact: {
     location: "Madaripur, Bangladesh",
@@ -105,7 +105,7 @@ export const resumeData: ResumeData = {
     {
       title: "Software Engineer",
       company: "Krishibid Group",
-      duration: "Dec 2025 – Present",
+      duration: "Dec 2025 – Aug 2026",
 
       bullets: [
         "Develop and maintain a large-scale custom ERP using Node.js, TypeScript, React, Next.js, Redux, and PostgreSQL.",
@@ -125,7 +125,7 @@ export const resumeData: ResumeData = {
     {
       title: "Software Engineer",
       company: "IT Scholar",
-      duration: "Jun 2024 – Nov 2025",
+      duration: "Jun 2023 – Nov 2025",
 
       bullets: [
         "Customized Odoo ERP modules and workflows based on business requirements across backend and frontend systems.",
@@ -147,7 +147,7 @@ export const resumeData: ResumeData = {
     {
       name: "ERP & E-Commerce Platform",
 
-      link: "",
+      link: "https://ecommerce-website-jet-delta.vercel.app",
 
       bullets: [
         "Built a full-stack ERP with integrated e-commerce for inventory, sales, purchases, accounting, and online orders.",

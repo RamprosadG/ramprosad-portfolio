@@ -12,7 +12,7 @@ const experiences: Experience[] = [
   {
     company: "Krishibid Group",
     role: "Software Engineer",
-    duration: "Dec 2025 – Present",
+    duration: "Dec 2025 – Aug 2026",
     current: true,
     experiences: [
       "Developing a large-scale custom ERP system using the MERN stack with TypeScript and PostgreSQL as the primary database.",
@@ -27,7 +27,7 @@ const experiences: Experience[] = [
   {
     company: "IT Scholar",
     role: "Software Engineer",
-    duration: "Jun 2024 – Nov 2025",
+    duration: "Jun 2023 – Nov 2025",
     experiences: [
       "Worked on multiple ERP solutions using Odoo, customizing modules, workflows, and business logic based on client requirements.",
       "Developed and maintained full-stack applications including ERP systems, e-commerce platforms, and MERN stack projects.",
