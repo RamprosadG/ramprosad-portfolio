@@ -13,16 +13,16 @@ import ssCompany from "../../assets/images/projects/spend-smart/company.png";
 import ssStatistics from "../../assets/images/projects/spend-smart/statistics.png";
 import ssUser from "../../assets/images/projects/spend-smart/user.png";
 // Spoken English Practice Images
-import sepHome from "../../assets/images/projects/spoken-english-practice/Home.png";
-import sepIPA from "../../assets/images/projects/spoken-english-practice/Ipa.png";
-import sepVocabulary from "../../assets/images/projects/spoken-english-practice/Vocabulary.png";
-import sepSentence from "../../assets/images/projects/spoken-english-practice/Sentence.png";
-import sepConversation from "../../assets/images/projects/spoken-english-practice/Conversation.png";
-import sepPresentation from "../../assets/images/projects/spoken-english-practice/Presentation.png";
-import sepStory from "../../assets/images/projects/spoken-english-practice/Story.png";
-import sepVideo from "../../assets/images/projects/spoken-english-practice/Video.png";
-import sepListening from "../../assets/images/projects/spoken-english-practice/Listening.png";
-import sepPractice from "../../assets/images/projects/spoken-english-practice/Practice.png";
+import sepHome from "../../assets/images/projects/spoken-english-practice/home.png";
+import sepIPA from "../../assets/images/projects/spoken-english-practice/ipa.png";
+import sepVocabulary from "../../assets/images/projects/spoken-english-practice/vocabulary.png";
+import sepSentence from "../../assets/images/projects/spoken-english-practice/sentence.png";
+import sepConversation from "../../assets/images/projects/spoken-english-practice/conversation.png";
+import sepPresentation from "../../assets/images/projects/spoken-english-practice/presentation.png";
+import sepStory from "../../assets/images/projects/spoken-english-practice/story.png";
+import sepVideo from "../../assets/images/projects/spoken-english-practice/video.png";
+import sepListening from "../../assets/images/projects/spoken-english-practice/listening.png";
+import sepPractice from "../../assets/images/projects/spoken-english-practice/practice.png";
 
 
 // Dynamic Blog Images
