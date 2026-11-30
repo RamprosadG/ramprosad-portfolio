@@ -5,48 +5,34 @@ import ProjectCard from "./ProjectCard";
 // SpendSmart Images
 import ssHome from "../../assets/images/projects/spend-smart/home.png";
 import ssDashboard from "../../assets/images/projects/spend-smart/dashboard.png";
-import ssLogin from "../../assets/images/projects/spend-smart/login.png";
-import ssRegister from "../../assets/images/projects/spend-smart/register.png";
-import ssAdminRegister from "../../assets/images/projects/spend-smart/admin-register.png";
 import ssExpense from "../../assets/images/projects/spend-smart/expense.png";
-import ssExpenseDetails from "../../assets/images/projects/spend-smart/expense-details.png";
 import ssIncome from "../../assets/images/projects/spend-smart/income.png";
-import ssIncomeDetails from "../../assets/images/projects/spend-smart/income-details.png";
 import ssCategory from "../../assets/images/projects/spend-smart/category.png";
-import ssCreateCategory from "../../assets/images/projects/spend-smart/create-category.png";
 import ssTransaction from "../../assets/images/projects/spend-smart/transaction.png";
-import ssTransactionDetails from "../../assets/images/projects/spend-smart/transaction-details.png";
-import ssCreateTransaction from "../../assets/images/projects/spend-smart/create-transaction.png";
-import ssCreateExpense from "../../assets/images/projects/spend-smart/create-expense.png";
-import ssCreateIncome from "../../assets/images/projects/spend-smart/create-income.png";
-import ssCreateUser from "../../assets/images/projects/spend-smart/create-user.png";
 import ssCompany from "../../assets/images/projects/spend-smart/company.png";
-import ssCreateCompany from "../../assets/images/projects/spend-smart/create-company.png";
 import ssStatistics from "../../assets/images/projects/spend-smart/statistics.png";
-import ssProfile from "../../assets/images/projects/spend-smart/profile.png";
 import ssUser from "../../assets/images/projects/spend-smart/user.png";
+// Spoken English Practice Images
+import sepHome from "../../assets/images/projects/spoken-english-practice/home.png";
+import sepIPA from "../../assets/images/projects/spoken-english-practice/ipa.png";
+import sepVocabulary from "../../assets/images/projects/spoken-english-practice/vocabulary.png";
+import sepSentence from "../../assets/images/projects/spoken-english-practice/sentence.png";
+import sepConversation from "../../assets/images/projects/spoken-english-practice/conversation.png";
+import sepPresentation from "../../assets/images/projects/spoken-english-practice/presentation.png";
+import sepStory from "../../assets/images/projects/spoken-english-practice/story.png";
+import sepVideo from "../../assets/images/projects/spoken-english-practice/video.png";
+import sepListening from "../../assets/images/projects/spoken-english-practice/listening.png";
+import sepPractice from "../../assets/images/projects/spoken-english-practice/practice.png";
+
+
 // Dynamic Blog Images
 import dbHome from "../../assets/images/projects/dynamic-blog/home.png";
-import dbHomeLoggedin from "../../assets/images/projects/dynamic-blog/home-loggedin.png";
-import dbLogin from "../../assets/images/projects/dynamic-blog/login.png";
-import dbRegister from "../../assets/images/projects/dynamic-blog/register.png";
 import dbBlogDetails from "../../assets/images/projects/dynamic-blog/blog-details.png";
 import dbAdminDashboard from "../../assets/images/projects/dynamic-blog/admin-dashboard.png";
 import dbAdminBlog from "../../assets/images/projects/dynamic-blog/admin-blog.png";
-import dbCreateBlog from "../../assets/images/projects/dynamic-blog/create-blog.png";
 import dbAdminCategory from "../../assets/images/projects/dynamic-blog/admin-category.png";
-import dbCreateCategory from "../../assets/images/projects/dynamic-blog/create-category.png";
 import dbAdminUser from "../../assets/images/projects/dynamic-blog/admin-user.png";
-import dbCreateUser from "../../assets/images/projects/dynamic-blog/create-user.png";
 import dbAdminCompany from "../../assets/images/projects/dynamic-blog/admin-company.png";
-import dbCreateCompany from "../../assets/images/projects/dynamic-blog/create-company.png";
-import dbAdminRegister from "../../assets/images/projects/dynamic-blog/admin-register.png";
-import dbProfile from "../../assets/images/projects/dynamic-blog/profile.png";
-// Grocery Website Images
-import gwGrocery from "../../assets/images/projects/gorcery-website/grocery.png";
-import gwSpendSmart from "../../assets/images/projects/gorcery-website/spend-smart.png";
-import gwDynamicBlog from "../../assets/images/projects/gorcery-website/dynamic-blog.png";
-import gwPortfolio from "../../assets/images/projects/gorcery-website/portfolio.png";
 // Portfolio Images
 import pfAbout from "../../assets/images/projects/portfolio/about.png";
 import pfContact from "../../assets/images/projects/portfolio/contact.png";
@@ -71,53 +57,42 @@ import {
   SiTypescript,
   SiRedux,
   SiSocketdotio,
-  SiNestjs,
-  SiDocker,
+  // SiNestjs,
+  // SiDocker,
 } from "react-icons/si";
 
 const spendSmartImages = [
   ssHome,
-  ssRegister,
-  ssAdminRegister,
-  ssLogin,
-  ssProfile,
   ssDashboard,
   ssCategory,
-  ssCreateCategory,
   ssIncome,
-  ssCreateIncome,
-  ssIncomeDetails,
   ssExpense,
-  ssCreateExpense,
-  ssExpenseDetails,
   ssTransaction,
-  ssCreateTransaction,
-  ssTransactionDetails,
   ssStatistics,
   ssUser,
-  ssCreateUser,
   ssCompany,
-  ssCreateCompany,
+];
+const spokenEnglishPracticeImages = [
+  sepHome,
+  sepIPA,
+  sepVocabulary,
+  sepSentence,
+  sepConversation,
+  sepPresentation,
+  sepStory,
+  sepVideo,
+  sepListening,
+  sepPractice,
 ];
 const dynamicBlogImages = [
   dbHome,
-  dbRegister,
-  dbAdminRegister,
-  dbLogin,
-  dbHomeLoggedin,
-  dbProfile,
   dbBlogDetails,
   dbAdminDashboard,
   dbAdminCategory,
-  dbCreateCategory,
   dbAdminBlog,
-  dbCreateBlog,
   dbAdminUser,
-  dbCreateUser,
   dbAdminCompany,
-  dbCreateCompany,
 ];
-const groceryImages = [gwGrocery, gwSpendSmart, gwDynamicBlog, gwPortfolio];
 const portfolioImages = [
   pfAbout,
   pfService,
@@ -157,30 +132,53 @@ const projects = [
     ],
   },
   {
-  title: "ERP with E-Commerce",
-  images: groceryImages,
-  liveLink: "https://ecommerce-website-jet-delta.vercel.app",
-  techStack: [
-    { name: "NestJS", icon: SiNestjs },
-    { name: "PostgreSQL", icon: SiPostgresql },
-    { name: "Prisma", icon: SiPrisma },
-    { name: "Next.js", icon: SiNextdotjs },
-    { name: "TypeScript", icon: SiTypescript },
-    { name: "Tailwind CSS", icon: SiTailwindcss },
-    { name: "Redux Toolkit", icon: SiRedux },
-    { name: "Docker", icon: SiDocker },
-  ],
-  description: [
-    "Developed a full-stack ERP system with integrated e-Commerce functionality using NestJS, Next.js, PostgreSQL, and TypeScript.",
-    "Built a modular ERP platform including Accounting, Purchase, Sales, Inventory, Customer, Supplier, and User Management modules.",
-    "Implemented secure JWT authentication with role-based access control (RBAC) for fine-grained user permissions.",
-    "Designed a scalable REST API architecture with NestJS and Prisma ORM for efficient data access and maintainability.",
-    "Developed a responsive Next.js frontend with Tailwind CSS and Redux Toolkit for efficient state management and seamless user experience.",
-    "Integrated the ERP with an e-Commerce platform to synchronize products, inventory, customers, and sales orders.",
-    "Containerized both frontend and backend applications using Docker to ensure consistent development and deployment environments.",
-    "Built the entire application with TypeScript across the frontend and backend for improved type safety, maintainability, and developer productivity.",
-  ],
-},
+    title: "Spoken English Practice",
+    images: spokenEnglishPracticeImages,
+    liveLink: "https://spoken-english-practice-xi.vercel.app",
+    techStack: [
+      { name: "Next JS", icon: SiNextdotjs },
+      { name: "PostgreSQL", icon: SiPostgresql },
+      { name: "Prisma", icon: SiPrisma },
+      { name: "Tailwind CSS", icon: SiTailwindcss },
+    ],
+    description: [
+      "Developed a full-stack spoken English learning platform where learners listen, repeat and speak, with every line carrying IPA transcription and native-accent audio.",
+      "Built a content library of 117 vocabulary words, 242 sentences, 90 two-speaker conversations, 58 presentations, 30 stories, 30 curated videos and 38 dictation exercises, each organized into categories.",
+      "Created an IPA Sound module covering all 44 English sounds (7 short vowels, 5 long vowels, 8 diphthongs and 24 consonants), with recorded audio and example words for each sound.",
+      "Implemented vocabulary and sentence learning with Bengali meanings, examples, synonyms and antonyms, plus expandable rows with replayable audio.",
+      "Designed a conversation practice mode with a separate voice for each speaker, so learners can rehearse both sides of a dialogue turn by turn.",
+      "Built a listening and dictation tool that plays one hidden sentence at a time, lets users type what they hear, and gives a hint only for the words they got wrong.",
+      "Added a custom Practice workspace where users paste their own text, choose an accent and speed, and play it back sentence by sentence.",
+      "Added a video section with an embedded player so learners can watch curated lessons without leaving the site.",
+      "Used PostgreSQL with Prisma ORM to model categories, texts, sentences and speaker turns, with category filtering and paginated listings.",
+      "Delivered a responsive, SEO-optimized UI with per-page metadata and Open Graph previews, and deployed it on Vercel.",
+    ],
+  },
+  // {
+  //   title: "ERP with E-Commerce",
+  //   images: groceryImages,
+  //   liveLink: "https://ecommerce-website-jet-delta.vercel.app",
+  //   techStack: [
+  //     { name: "NestJS", icon: SiNestjs },
+  //     { name: "PostgreSQL", icon: SiPostgresql },
+  //     { name: "Prisma", icon: SiPrisma },
+  //     { name: "Next.js", icon: SiNextdotjs },
+  //     { name: "TypeScript", icon: SiTypescript },
+  //     { name: "Tailwind CSS", icon: SiTailwindcss },
+  //     { name: "Redux Toolkit", icon: SiRedux },
+  //     { name: "Docker", icon: SiDocker },
+  //   ],
+  //   description: [
+  //     "Developed a full-stack ERP system with integrated e-Commerce functionality using NestJS, Next.js, PostgreSQL, and TypeScript.",
+  //     "Built a modular ERP platform including Accounting, Purchase, Sales, Inventory, Customer, Supplier, and User Management modules.",
+  //     "Implemented secure JWT authentication with role-based access control (RBAC) for fine-grained user permissions.",
+  //     "Designed a scalable REST API architecture with NestJS and Prisma ORM for efficient data access and maintainability.",
+  //     "Developed a responsive Next.js frontend with Tailwind CSS and Redux Toolkit for efficient state management and seamless user experience.",
+  //     "Integrated the ERP with an e-Commerce platform to synchronize products, inventory, customers, and sales orders.",
+  //     "Containerized both frontend and backend applications using Docker to ensure consistent development and deployment environments.",
+  //     "Built the entire application with TypeScript across the frontend and backend for improved type safety, maintainability, and developer productivity.",
+  //   ],
+  // },
   {
     title: "Dynamic Blog",
     images: dynamicBlogImages,

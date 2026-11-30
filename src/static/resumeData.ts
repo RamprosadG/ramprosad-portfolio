@@ -144,19 +144,34 @@ export const resumeData: ResumeData = {
   ],
 
   projects: [
-    {
-      name: "ERP & E-Commerce Platform",
+    // {
+    //   name: "ERP & E-Commerce Platform",
 
-      link: "https://ecommerce-website-jet-delta.vercel.app",
+    //   link: "https://ecommerce-website-jet-delta.vercel.app",
+
+    //   bullets: [
+    //     "Built a full-stack ERP with integrated e-commerce for inventory, sales, purchases, accounting, and online orders.",
+
+    //     "Implemented JWT authentication, RBAC, real-time inventory synchronization, order processing, and accounting workflows.",
+    //   ],
+
+    //   tech:
+    //     "Node.js, Nest.js, Next.js, Redux, TanStack Query, Tailwind CSS, PostgreSQL, Prisma",
+    // },
+
+    {
+      name: "Spoken English Practice",
+
+      link: "https://spoken-english-practice-xi.vercel.app",
 
       bullets: [
-        "Built a full-stack ERP with integrated e-commerce for inventory, sales, purchases, accounting, and online orders.",
+        "Practising spoken English through daily presentations, real-life conversations, pronunciation exercises, and vocabulary building.",
 
-        "Implemented JWT authentication, RBAC, real-time inventory synchronization, order processing, and accounting workflows.",
+        "Developing communication skills, sentence stress, natural chunking, British English pronunciation, and confidence for professional communication and ESL teaching.",
       ],
 
       tech:
-        "Node.js, Nest.js, Next.js, Redux, TanStack Query, Tailwind CSS, PostgreSQL, Prisma",
+        "Next.js, Tailwind CSS, TypeScript, postgreSQL, Prisma",
     },
 
     {
